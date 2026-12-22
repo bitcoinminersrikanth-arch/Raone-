@@ -1,0 +1,4 @@
+google-genai
+PySide6
+discord.py
+python-dotenv
