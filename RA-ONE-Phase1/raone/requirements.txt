@@ -1,5 +1,0 @@
-google-genai
-PySide6
-discord.py[voice]
-python-dotenv
-edge-tts
